@@ -1,0 +1,25 @@
+{
+  "name": "scan-secrets",
+  "version": "1.0.0",
+  "description": "Scan git-tracked files for inlined API keys and secrets",
+  "main": "scan-secrets.cjs",
+  "bin": {
+    "scan-secrets": "./scan-secrets.cjs"
+  },
+  "scripts": {
+    "start": "node scan-secrets.cjs"
+  },
+  "keywords": [
+    "secrets",
+    "api-keys",
+    "security",
+    "git",
+    "scanner",
+    "devops"
+  ],
+  "author": "ayushpalstadia-cloud",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  }
+}
