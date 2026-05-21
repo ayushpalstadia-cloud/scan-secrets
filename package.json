@@ -18,7 +18,7 @@
     "devops"
   ],
   "author": "",
-  "license": "MIT",
+
   "engines": {
     "node": ">=16"
   }
