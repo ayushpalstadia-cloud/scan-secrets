@@ -17,7 +17,7 @@
     "scanner",
     "devops"
   ],
-  "author": "ayushpalstadia-cloud",
+  "author": "",
   "license": "MIT",
   "engines": {
     "node": ">=16"
